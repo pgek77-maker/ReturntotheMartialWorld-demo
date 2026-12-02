@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101814">
+  <title>무림잔화 · 전투 플레이테스트</title>
+  <script type="module" crossorigin src="./assets/index-DWHw_YhT.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BQKXKDME.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <div><h1>무림잔화</h1><p id="chapter">1장 · 화산 산문</p></div>
+      <button id="menu" type="button">정비</button>
+    </header>
+    <section class="battle" aria-label="전투">
+      <div id="field"></div>
+      <div class="hud" aria-live="off">
+        <div class="vitals"><b id="level">Lv.1</b><span id="hp-label">100 / 100</span></div>
+        <div id="hp-track" class="track" role="progressbar" aria-label="체력" aria-valuemin="0" aria-valuemax="100"><span id="hp"></span></div>
+        <div id="xp-track" class="track xp" role="progressbar" aria-label="경험치" aria-valuemin="0" aria-valuemax="100"><span id="xp"></span></div>
+        <div class="hud-bottom"><span id="goal"></span><span id="time"></span></div>
+      </div>
+      <div id="toast" role="status"></div>
+      <div id="actions"></div>
+      <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="dialog-title" hidden>
+        <section class="panel">
+          <h2 id="dialog-title"></h2>
+          <p id="dialog-note"></p>
+          <div id="options"></div>
+        </section>
+      </div>
+    </section>
+    <footer class="controls">
+      <span>드래그 / WASD · 자동 공격</span>
+      <span id="equipped"></span>
+    </footer>
+  </main>
+</body>
+</html>
